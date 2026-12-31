@@ -48,7 +48,11 @@ function Game() {
         setGuessList={setGuessList}
         addGuess={addGuess}
       />
-      <ResultBanner gameStatus={gameStatus} guessList={guessList} />
+      <ResultBanner
+        gameStatus={gameStatus}
+        guessList={guessList}
+        answer={answer}
+      />
     </>
   );
 }
